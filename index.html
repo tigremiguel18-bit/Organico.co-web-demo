@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Organi.co — coffee, food & people. Concept website demo." />
+  <title>ORGANI.CO — Coffee, Food & People</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="cursor" id="cursor"><span>VIEW</span></div>
+
+  <header class="nav" id="nav">
+    <a href="#home" class="brand">ORGANI.CO</a>
+
+    <nav class="nav__links" aria-label="Navegación principal">
+      <a href="#about">ABOUT</a>
+      <a href="#menu">MENU</a>
+      <a href="#feed">THE FEED</a>
+      <a href="#visit">VISIT</a>
+    </nav>
+
+    <a class="nav__ig" href="https://www.instagram.com/organi.co.coffeeshop/" target="_blank" rel="noopener">
+      INSTAGRAM ↗
+    </a>
+
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">ABOUT</a>
+      <a href="#menu">MENU</a>
+      <a href="#feed">THE FEED</a>
+      <a href="#visit">VISIT</a>
+      <a href="https://www.instagram.com/organi.co.coffeeshop/" target="_blank" rel="noopener">INSTAGRAM ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero__noise"></div>
+      <div class="hero__copy">
+        <p class="kicker">COFFEE · FOOD · PEOPLE</p>
+        <h1 class="hero__title" aria-label="Organi.co">
+          <span>ORGANI.</span><span class="outline">CO</span>
+        </h1>
+        <div class="hero__meta">
+          <span>CUENCA, ECUADOR</span>
+          <span>SCROLL TO TASTE ↓</span>
+        </div>
+      </div>
+
+      <figure class="hero__media magnetic-media" data-cursor="ENTER">
+        <img src="assets/social-moment.png" alt="Momento social tomando una bebida en Organi.co">
+      </figure>
+
+      <div class="hero__badge">
+        <span>GOOD</span>
+        <span>COFFEE</span>
+        <span>DAILY</span>
+      </div>
+    </section>
+
+    <section class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>GOOD COFFEE — GOOD FOOD — GOOD PEOPLE — CUENCA — ORGANI.CO — </span>
+        <span>GOOD COFFEE — GOOD FOOD — GOOD PEOPLE — CUENCA — ORGANI.CO — </span>
+      </div>
+    </section>
+
+    <section class="intro" id="about">
+      <div class="intro__left reveal">
+        <span class="section-no">01 / ABOUT</span>
+        <h2>COFFEE<br>WITHOUT<br>THE QUIET.</h2>
+      </div>
+
+      <div class="intro__right">
+        <p class="intro__lead reveal">
+          Un coffee spot hecho para comer bien, probar bebidas diferentes,
+          trabajar un rato y quedarse más de lo planeado.
+        </p>
+
+        <figure class="intro__photo reveal magnetic-media" data-cursor="LOOK">
+          <img src="assets/coffee-table.png" alt="Mesa con café, bebida verde y laptop">
+        </figure>
+
+        <div class="intro__facts reveal">
+          <span>COFFEE</span>
+          <span>BRUNCH</span>
+          <span>SOCIAL</span>
+          <span>CREATIVE</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu" id="menu">
+      <header class="menu__head reveal">
+        <span class="section-no">02 / MENU</span>
+        <h2>WHAT ARE<br>YOU HAVING?</h2>
+      </header>
+
+      <div class="menu-browser">
+        <div class="menu-browser__visual reveal">
+          <img id="menuPreview" src="assets/waffle-platano-verde.png" alt="Vista previa del menú">
+          <div class="menu-browser__label" id="menuLabel">WAFFLE · PLÁTANO VERDE</div>
+        </div>
+
+        <div class="menu-browser__list">
+          <button class="menu-row active reveal"
+                  data-img="assets/waffle-platano-verde.png"
+                  data-label="WAFFLE · PLÁTANO VERDE">
+            <span>01</span><strong>BREAKFAST</strong><em>WAFFLE · PLÁTANO VERDE</em><b>↗</b>
+          </button>
+
+          <button class="menu-row reveal"
+                  data-img="assets/yuca-waffle.png"
+                  data-label="YUCA · WAFFLE">
+            <span>02</span><strong>SAVORY</strong><em>YUCA · WAFFLE</em><b>↗</b>
+          </button>
+
+          <button class="menu-row reveal"
+                  data-img="assets/lavanda-chai.png"
+                  data-label="LAVANDA · CHAI TEA">
+            <span>03</span><strong>DRINKS</strong><em>LAVANDA · CHAI TEA</em><b>↗</b>
+          </button>
+
+          <button class="menu-row reveal"
+                  data-img="assets/signature-drinks.png"
+                  data-label="SIGNATURE DRINKS">
+            <span>04</span><strong>SIGNATURE</strong><em>MATCHA · LATTE · CHAI</em><b>↗</b>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement">
+      <div class="statement__line">
+        <span>NOT JUST</span>
+        <figure class="statement__img magnetic-media" data-cursor="YUM">
+          <img src="assets/yuca-waffle.png" alt="Yuca waffle">
+        </figure>
+        <span>ANOTHER</span>
+      </div>
+
+      <div class="statement__line statement__line--offset">
+        <span>COFFEE</span>
+        <span class="acid">SPOT.</span>
+        <figure class="statement__img statement__img--round magnetic-media" data-cursor="SIP">
+          <img src="assets/lavanda-chai.png" alt="Lavanda chai tea">
+        </figure>
+      </div>
+    </section>
+
+    <section class="feed" id="feed">
+      <header class="feed__head reveal">
+        <span class="section-no">03 / THE FEED</span>
+        <h2>SEEN AT<br>ORGANI.CO</h2>
+        <a href="https://www.instagram.com/organi.co.coffeeshop/" target="_blank" rel="noopener">
+          @ORGANI.CO.COFFEESHOP ↗
+        </a>
+      </header>
+
+      <div class="feed-grid">
+        <figure class="feed-card feed-card--tall reveal magnetic-media" data-cursor="OPEN">
+          <img src="assets/social-moment.png" alt="Lifestyle en Organi.co">
+          <figcaption>COFFEE & PEOPLE</figcaption>
+        </figure>
+
+        <figure class="feed-card reveal magnetic-media" data-cursor="OPEN">
+          <img src="assets/waffle-platano-verde.png" alt="Waffle plátano verde">
+          <figcaption>WAFFLE / PLÁTANO VERDE</figcaption>
+        </figure>
+
+        <figure class="feed-card reveal magnetic-media" data-cursor="OPEN">
+          <img src="assets/signature-drinks.png" alt="Bebidas de la casa">
+          <figcaption>SIGNATURE DRINKS</figcaption>
+        </figure>
+
+        <figure class="feed-card feed-card--wide reveal magnetic-media" data-cursor="OPEN">
+          <img src="assets/coffee-table.png" alt="Coffee table">
+          <figcaption>WORK · SIP · STAY</figcaption>
+        </figure>
+
+        <figure class="feed-card reveal magnetic-media" data-cursor="OPEN">
+          <img src="assets/lavanda-chai.png" alt="Lavanda chai">
+          <figcaption>LAVANDA / CHAI TEA</figcaption>
+        </figure>
+
+        <figure class="feed-card reveal magnetic-media" data-cursor="OPEN">
+          <img src="assets/yuca-waffle.png" alt="Yuca waffle">
+          <figcaption>YUCA / WAFFLE</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="visit__top reveal">
+        <span class="section-no section-no--light">04 / VISIT</span>
+        <p>GOOD COFFEE<br>IS BETTER<br>IN PERSON.</p>
+      </div>
+
+      <div class="visit__main">
+        <h2 class="reveal">COME<br><span>HANG</span><br>OUT.</h2>
+
+        <div class="visit__links reveal">
+          <a href="https://www.google.com/maps/search/?api=1&query=Organi.co%20Coffee%20Shop%20Cuenca%20Ecuador"
+             target="_blank" rel="noopener">
+            DIRECTIONS <span>↗</span>
+          </a>
+          <a href="https://www.instagram.com/organi.co.coffeeshop/"
+             target="_blank" rel="noopener">
+            INSTAGRAM <span>↗</span>
+          </a>
+          <a href="#home">
+            BACK TO TOP <span>↑</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="visit__footer">
+        <span>ORGANI.CO</span>
+        <span>COFFEE · FOOD · PEOPLE</span>
+        <span>CONCEPT WEBSITE DEMO</span>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button id="lightboxClose" aria-label="Cerrar">×</button>
+    <img id="lightboxImg" alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
